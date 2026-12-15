@@ -13,29 +13,73 @@ body_class: 'events-page'
     the world of building personal brand empires. I also throw music and art parties.
   </p>
 
-  <div class="event-feature">
+  <div class="event-feature event-feature--summit">
     <h2>The 2027 Future-Proof Creator Summit</h2>
-    <p class="event-date"><strong>Coming 2027 · Abbotsford, BC</strong></p>
+    <p class="event-date"><strong>June 4&ndash;6, 2027 &middot; University of the Fraser Valley, Abbotsford, BC</strong></p>
 
     <p class="event-description">
-      Three days for serious creators, educators, and digital entrepreneurs to master the
-      timeless principles and modern strategies behind building a sustainable, high-income
-      creative business that survives the AI revolution, without compromising their passion.
-      Expect the best thinkers in personal brand building, and a room full of people who
-      leave as collaborators, friends, and business partners.
+      Three days in person with 100+ creators, educators, and digital entrepreneurs, learning to
+      monetize their knowledge and earn a living on their own terms. Talks, working sessions,
+      and long stretches with a room full of people who leave as collaborators, friends, and
+      business partners. A virtual ticket is available if you can't travel.
     </p>
 
-    <p class="event-description">
-      Tickets aren't public yet, and the first twenty sold out in pre-sale. Get on the
-      waitlist to be first to know when the dates, speakers, and tickets are announced, and
-      to lock in your place before the room fills up again.
-    </p>
+    <h3 class="summit-speakers-title">The first speakers</h3>
+    <ul class="summit-speakers">
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/dan-koe.jpg' | relative_url }}" alt="Dan Koe" loading="lazy">
+        <span class="summit-speaker__name">Dan Koe</span>
+        <span class="summit-speaker__role">Writer and founder of Eden</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/andrew-daye.jpg' | relative_url }}" alt="Andrew Daye" loading="lazy">
+        <span class="summit-speaker__name">Andrew Daye</span>
+        <span class="summit-speaker__role">Breath and mental performance coach</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/dan-goldfield.jpg' | relative_url }}" alt="Dan Goldfield" loading="lazy">
+        <span class="summit-speaker__name">Dan Goldfield</span>
+        <span class="summit-speaker__role">Writer</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/david-morin.jpg' | relative_url }}" alt="David Morin" loading="lazy">
+        <span class="summit-speaker__name">David Morin</span>
+        <span class="summit-speaker__role">Poet</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/nathalie-agnes.jpg' | relative_url }}" alt="Nathalie Agnes" loading="lazy">
+        <span class="summit-speaker__name">Nathalie Agnes</span>
+        <span class="summit-speaker__role">Writer</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/taylin-simmonds.jpg' | relative_url }}" alt="Taylin Simmonds" loading="lazy">
+        <span class="summit-speaker__name">Taylin Simmonds</span>
+        <span class="summit-speaker__role">Ghostwriter and brand consultant</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/zach-scannapieco.jpg' | relative_url }}" alt="Zach Scannapieco" loading="lazy">
+        <span class="summit-speaker__name">Zach Scannapieco</span>
+        <span class="summit-speaker__role">Performance coach</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/paul-musso.jpg' | relative_url }}" alt="Paul Musso" loading="lazy">
+        <span class="summit-speaker__name">Paul Musso</span>
+        <span class="summit-speaker__role">Philosopher, PhD</span>
+      </li>
+      <li class="summit-speaker">
+        <img src="{{ '/assets/images/events/speakers/samantha-postman.jpg' | relative_url }}" alt="Samantha Postman" loading="lazy">
+        <span class="summit-speaker__name">Samantha Postman</span>
+        <span class="summit-speaker__role">Serial founder</span>
+      </li>
+    </ul>
+    <p class="event-subtitle summit-speakers-note">More speakers and the full schedule are announced in early 2027.</p>
 
     <p class="event-cta">
       <a href="https://www.thelivinginternet.com/" target="_blank" rel="noopener" class="event-link">
-        Get on the waitlist →
+        See the speakers, schedule &amp; tickets →
       </a>
     </p>
+    <p class="event-note">Everything lives at thelivinginternet.com</p>
   </div>
 
   <div class="event-feature">

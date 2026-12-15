@@ -41,6 +41,20 @@
   .hero-tagline {
     font-size: 0.85rem;
     color: #606060;
+
+    .hero-tagline__link {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid #404040;
+      transition: color 0.2s ease, border-color 0.2s ease;
+
+      &:hover,
+      &:focus-visible {
+        color: #d0d0d0;
+        border-bottom-color: #909090;
+      }
+    }
+
     margin: 0;
     letter-spacing: 0.08em;
     text-transform: uppercase;
